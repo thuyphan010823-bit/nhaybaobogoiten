@@ -1,0 +1,307 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Baloo 2", system-ui, sans-serif;
+  --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background: linear-gradient(180deg, #8fd3ff 0%, #c8ecff 42%, #daf4c8 100%);
+    color: #1e293b;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Tactile 3D Toy / Pixar UI surfaces */
+.panel-3d {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f5ec 100%);
+  border: 3px solid #ffffff;
+  box-shadow:
+    inset 0 4px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -4px 0 rgba(148, 163, 184, 0.22),
+    0 8px 0 rgba(30, 58, 95, 0.16),
+    0 18px 34px rgba(15, 23, 42, 0.16);
+}
+
+.panel-3d-dark {
+  background: linear-gradient(180deg, #334155 0%, #1e293b 100%);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -3px 0 rgba(15, 23, 42, 0.55);
+}
+
+.title-3d {
+  text-shadow:
+    0 2px 0 #fff,
+    0 4px 0 rgba(154, 52, 18, 0.28),
+    0 6px 12px rgba(154, 52, 18, 0.16);
+}
+
+/* Chunky glossy 3D push buttons */
+.btn-3d {
+  position: relative;
+  overflow: hidden;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms ease, filter 140ms ease;
+}
+.btn-3d::before {
+  content: "";
+  position: absolute;
+  inset: 2px 4px auto 4px;
+  height: 44%;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0.04) 100%);
+  pointer-events: none;
+}
+.btn-3d:hover:not(:disabled) {
+  filter: brightness(1.04);
+  transform: translateY(-1px);
+}
+.btn-3d:active:not(:disabled) {
+  transform: translateY(4px);
+}
+
+.btn-3d-orange {
+  background: linear-gradient(180deg, #ff8f3a 0%, #f25f16 65%, #d94608 100%);
+  border: 3px solid #fff7ed;
+  box-shadow:
+    0 6px 0 #9a3412,
+    0 12px 22px rgba(154, 52, 18, 0.34),
+    inset 0 2px 0 rgba(255, 255, 255, 0.55);
+}
+.btn-3d-orange:active:not(:disabled) {
+  box-shadow: 0 2px 0 #9a3412, 0 5px 10px rgba(154, 52, 18, 0.25);
+}
+
+.btn-3d-blue {
+  background: linear-gradient(180deg, #4db8ff 0%, #1d80d9 70%, #155ea8 100%);
+  border: 2.5px solid #eff6ff;
+  box-shadow:
+    0 5px 0 #1e3a8a,
+    0 9px 16px rgba(30, 58, 138, 0.25),
+    inset 0 2px 0 rgba(255, 255, 255, 0.5);
+}
+.btn-3d-blue:active:not(:disabled) {
+  box-shadow: 0 1px 0 #1e3a8a;
+}
+
+.btn-3d-green {
+  background: linear-gradient(180deg, #4ade80 0%, #16a34a 70%, #15803d 100%);
+  border: 2.5px solid #f0fdf4;
+  box-shadow:
+    0 5px 0 #14532d,
+    0 9px 16px rgba(20, 83, 45, 0.26),
+    inset 0 2px 0 rgba(255, 255, 255, 0.48);
+}
+.btn-3d-green:active:not(:disabled) {
+  box-shadow: 0 1px 0 #14532d;
+}
+
+.btn-3d-gold {
+  background: linear-gradient(180deg, #fef08a 0%, #facc15 65%, #eab308 100%);
+  border: 2.5px solid #fffbeb;
+  box-shadow:
+    0 5px 0 #a16207,
+    0 9px 16px rgba(161, 98, 7, 0.25),
+    inset 0 2px 0 rgba(255, 255, 255, 0.65);
+}
+.btn-3d-gold:active:not(:disabled) {
+  box-shadow: 0 1px 0 #a16207;
+}
+
+.btn-3d-pink {
+  background: linear-gradient(180deg, #f9a8d4 0%, #ec4899 68%, #be185d 100%);
+  border: 2.5px solid #fdf2f8;
+  box-shadow:
+    0 5px 0 #831843,
+    0 9px 16px rgba(131, 24, 67, 0.24),
+    inset 0 2px 0 rgba(255, 255, 255, 0.5);
+}
+
+.btn-3d-white {
+  background: linear-gradient(180deg, #ffffff 0%, #eef2f6 100%);
+  border: 2.5px solid #ffffff;
+  box-shadow:
+    0 4px 0 #94a3b8,
+    0 8px 14px rgba(15, 23, 42, 0.12),
+    inset 0 2px 0 rgba(255, 255, 255, 0.9);
+}
+.btn-3d-white:active:not(:disabled) {
+  box-shadow: 0 1px 0 #94a3b8;
+}
+
+.btn-3d-red {
+  background: linear-gradient(180deg, #fb7185 0%, #e11d48 70%, #be123c 100%);
+  border: 2.5px solid #fff1f2;
+  box-shadow:
+    0 4px 0 #881337,
+    0 8px 14px rgba(136, 19, 55, 0.22),
+    inset 0 2px 0 rgba(255, 255, 255, 0.4);
+}
+
+/* Backwards alias for existing secondary buttons */
+.btn-tactile {
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms ease, filter 140ms ease;
+}
+.btn-tactile:active:not(:disabled) {
+  transform: translateY(3px);
+}
+
+/* 3D Glossy Character Medallion Token */
+.token-3d {
+  box-shadow:
+    0 6px 0 rgba(15, 23, 42, 0.24),
+    0 12px 20px rgba(15, 23, 42, 0.28),
+    inset 0 3px 6px rgba(255, 255, 255, 0.85);
+}
+
+/* Tactile cartoon keyframes (compositor-only: transform & opacity) */
+@keyframes idle-hop {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scaleY(1) scaleX(1);
+  }
+  30% {
+    transform: translate3d(0, 2px, 0) scaleY(0.94) scaleX(1.05);
+  }
+  60% {
+    transform: translate3d(0, -10px, 0) scaleY(1.05) scaleX(0.96);
+  }
+  85% {
+    transform: translate3d(0, 0, 0) scaleY(0.96) scaleX(1.03);
+  }
+}
+
+@keyframes winner-jump {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-3deg) scale(1.06);
+  }
+  42% {
+    transform: translate3d(0, -20px, 0) rotate(3deg) scale(1.13);
+  }
+  72% {
+    transform: translate3d(0, -3px, 0) rotate(-2deg) scale(1.08);
+  }
+}
+
+@keyframes dust-puff {
+  0% {
+    opacity: 0.85;
+    transform: translate3d(0, 0, 0) scale(0.5);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-22px, -10px, 0) scale(1.8);
+  }
+}
+
+@keyframes star-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) rotate(-20deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25) rotate(12deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.8) translate3d(0, -28px, 0) rotate(32deg);
+  }
+}
+
+@keyframes modal-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.88) translate3d(0, 16px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes banner-zoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.65);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes badge-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+.animate-idle-hop {
+  animation: idle-hop 1.4s ease-in-out infinite;
+}
+
+.animate-winner-jump {
+  animation: winner-jump 0.65s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-dust-puff {
+  animation: dust-puff 0.55s ease-out forwards;
+}
+
+.animate-star-pop {
+  animation: star-pop 1s ease-out infinite;
+}
+
+.animate-modal-pop {
+  animation: modal-pop 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-banner-zoom {
+  animation: banner-zoom 0.48s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-badge-float {
+  animation: badge-float 2.8s ease-in-out infinite;
+}
+
+/* Custom scrollbar */
+.nice-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.nice-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.05);
+  border-radius: 999px;
+}
+.nice-scroll::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.22);
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-idle-hop,
+  .animate-winner-jump,
+  .animate-dust-puff,
+  .animate-star-pop,
+  .animate-badge-float {
+    animation: none !important;
+  }
+}
