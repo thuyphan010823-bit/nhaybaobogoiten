@@ -80,7 +80,7 @@ export function QuestionModal({
         <div className="flex items-center justify-between gap-4 bg-gradient-to-b from-[#3DAEFF] via-[#1B80D9] to-[#135DA8] px-5 py-4 text-white shadow-[inset_0_3px_0_rgba(255,255,255,0.45),0_4px_0_rgba(15,23,42,0.16)] sm:px-7">
           <div className="min-w-0">
             <h2 id="question-modal-title" className="font-display truncate text-xl font-extrabold drop-shadow sm:text-2xl">
-              Bài 3: Máy tính và em · Bạn trả lời: <span className="text-[#FEF08A]">{winner.name}</span>
+              Bạn trả lời: <span className="text-[#FEF08A]">{winner.name}</span>
             </h2>
           </div>
           <div className="flex shrink-0 items-center gap-3">
